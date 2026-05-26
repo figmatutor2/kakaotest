@@ -1,0 +1,125 @@
+:root {
+  /* ──────────────────────────────────────────────────────────────
+   * PRIMITIVES — raw numeric values
+   * ────────────────────────────────────────────────────────────── */
+
+  /* Spacing scale (4px-grid based, 8 steps) */
+  --primitive-space-1: 2px;
+  --primitive-space-2: 4px;
+  --primitive-space-3: 6px;
+  --primitive-space-4: 8px;
+  --primitive-space-5: 10px;
+  --primitive-space-6: 12px;
+  --primitive-space-7: 16px;
+  --primitive-space-8: 20px;
+
+  /* Radius scale (6 steps) */
+  --primitive-radius-xs: 4px;
+  --primitive-radius-md: 16px;
+  --primitive-radius-lg: 20px;
+  --primitive-radius-xl: 24px;
+  --primitive-radius-pill: 32px;
+  --primitive-radius-full: 100px;
+
+  /* Typography primitives */
+  --primitive-font-family:
+    'Pretendard Variable', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', system-ui,
+    sans-serif;
+
+  --primitive-font-size-10: 10px;
+  --primitive-font-size-12: 12px;
+  --primitive-font-size-13: 13px;
+  --primitive-font-size-14: 14px;
+  --primitive-font-size-15: 15px;
+  --primitive-font-size-16: 16px;
+  --primitive-font-size-18: 18px;
+  --primitive-font-size-20: 20px;
+
+  --primitive-font-weight-regular: 400;
+  --primitive-font-weight-medium: 500;
+  --primitive-font-weight-semibold: 600;
+  --primitive-font-weight-bold: 700;
+
+  --primitive-line-height-normal: 1.5;
+
+  /* ──────────────────────────────────────────────────────────────
+   * SEMANTIC TOKENS — reference primitives only
+   * ────────────────────────────────────────────────────────────── */
+
+  /* Spacing (Figma `space/N` → `--spacing-N`) */
+  --spacing-1: var(--primitive-space-1);
+  --spacing-2: var(--primitive-space-2);
+  --spacing-3: var(--primitive-space-3);
+  --spacing-4: var(--primitive-space-4);
+  --spacing-5: var(--primitive-space-5);
+  --spacing-6: var(--primitive-space-6);
+  --spacing-7: var(--primitive-space-7);
+  --spacing-8: var(--primitive-space-8);
+
+  /* Spacing T-shirt aliases (back-compat for existing components) */
+  --spacing-xs: var(--primitive-space-2); /* 4px */
+  --spacing-sm: var(--primitive-space-4); /* 8px */
+  --spacing-md: var(--primitive-space-6); /* 12px */
+  --spacing-lg: var(--primitive-space-7); /* 16px */
+  --spacing-xl: var(--primitive-space-8); /* 20px */
+  --spacing-2xl: var(--primitive-radius-xl); /* 24px */
+
+  /* Radius */
+  --radius-xs: var(--primitive-radius-xs);
+  --radius-md: var(--primitive-radius-md);
+  --radius-lg: var(--primitive-radius-lg);
+  --radius-xl: var(--primitive-radius-xl);
+  --radius-pill: var(--primitive-radius-pill);
+  --radius-full: var(--primitive-radius-full);
+  /* Back-compat alias */
+  --radius-sm: var(--primitive-radius-xs);
+
+  /* Typography — font family */
+  --font-family-sans: var(--primitive-font-family);
+
+  /* Typography — font weight */
+  --font-weight-regular: var(--primitive-font-weight-regular);
+  --font-weight-medium: var(--primitive-font-weight-medium);
+  --font-weight-semibold: var(--primitive-font-weight-semibold);
+  --font-weight-bold: var(--primitive-font-weight-bold);
+
+  /* Typography — line height */
+  --line-height-normal: var(--primitive-line-height-normal);
+
+  /* Typography — text styles (font-size per Figma role) */
+  --text-display: var(--primitive-font-size-20);
+  --text-title-1: var(--primitive-font-size-20);
+  --text-title-2: var(--primitive-font-size-18);
+  --text-title-3: var(--primitive-font-size-16);
+  --text-subtitle: var(--primitive-font-size-15);
+  --text-body: var(--primitive-font-size-14);
+  --text-body-strong: var(--primitive-font-size-14);
+  --text-caption: var(--primitive-font-size-13);
+  --text-caption-strong: var(--primitive-font-size-13);
+  --text-caption-action: var(--primitive-font-size-12);
+  --text-caption-info: var(--primitive-font-size-12);
+  --text-label: var(--primitive-font-size-10);
+
+  /* Typography — generic size aliases */
+  --text-xs: var(--primitive-font-size-12);
+  --text-sm: var(--primitive-font-size-13);
+  --text-base: var(--primitive-font-size-14);
+  --text-md: var(--primitive-font-size-15);
+  --text-lg: var(--primitive-font-size-16);
+  --text-xl: var(--primitive-font-size-18);
+  --text-2xl: var(--primitive-font-size-20);
+
+  /* Letter spacing (per Figma typography styles, -N% of font-size) */
+  --letter-spacing-tightest: -0.03em; /* title-1 (-3%) */
+  --letter-spacing-tighter: -0.02em; /* title-2, body, caption-action (-2%) */
+  --letter-spacing-tight: -0.01em; /* subtitle (-1%) */
+  --letter-spacing-normal: 0;
+
+  /* Effects — shadow & glass */
+  --shadow-drop: 0 1px 20px 0 var(--primitive-black-alpha-10);
+  --shadow-glass: 0 0 0 0 transparent; /* GLASS effect (radius 4) — approximated; use backdrop-filter on element */
+
+  /* Back-compat shadow aliases */
+  --shadow-sm: var(--shadow-drop);
+  --shadow-md: var(--shadow-drop);
+}

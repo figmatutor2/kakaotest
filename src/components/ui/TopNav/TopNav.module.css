@@ -1,0 +1,62 @@
+.topNav {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  width: 100%;
+  padding: var(--spacing-6) var(--spacing-7);
+  background: var(--color-bg-default);
+}
+
+.title {
+  display: flex;
+  flex: 1 0 0;
+  align-items: center;
+  min-width: 0;
+  padding: 0 var(--spacing-2);
+}
+
+.titleText {
+  margin: 0;
+  font-family: var(--font-family-sans);
+  font-size: var(--text-display);
+  font-weight: var(--font-weight-bold);
+  letter-spacing: var(--letter-spacing-normal);
+  line-height: var(--line-height-normal);
+  color: var(--color-text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.iconButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  border-radius: var(--radius-full);
+  color: var(--color-icon-primary);
+  cursor: pointer;
+  transition: filter 120ms ease;
+}
+
+.iconButton:hover {
+  filter: brightness(0.85);
+}
+
+.iconButton:active {
+  filter: brightness(0.7);
+}
+
+.iconButton:focus-visible {
+  outline: var(--spacing-1) solid var(--color-interactive-action);
+  outline-offset: var(--spacing-1);
+}
+
+.iconButton:disabled {
+  color: var(--color-icon-tertiary);
+  cursor: not-allowed;
+  filter: none;
+}

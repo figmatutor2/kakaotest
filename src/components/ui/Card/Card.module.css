@@ -1,0 +1,146 @@
+.card {
+  background: var(--color-bg-card-brand);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-8);
+  width: 100%;
+  box-sizing: border-box;
+  color: var(--color-text-primary);
+  font-family: var(--font-family-sans);
+}
+
+.inner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-7);
+  width: 100%;
+}
+
+.topArea {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.moreRow {
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+}
+
+.moreButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  color: var(--color-icon-primary);
+  cursor: pointer;
+}
+
+.moreButton:focus-visible {
+  outline: var(--spacing-1) solid var(--color-interactive-action);
+  outline-offset: var(--spacing-1);
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-4);
+  width: 100%;
+}
+
+.thumbnailSlot {
+  display: inline-flex;
+  flex-shrink: 0;
+}
+
+.labelContainer {
+  display: flex;
+  flex: 1 0 0;
+  flex-direction: column;
+  gap: var(--spacing-1);
+  min-width: 0;
+}
+
+.titleRow {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-1);
+  color: var(--color-text-primary);
+}
+
+.title {
+  margin: 0;
+  font-size: var(--text-caption-info);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-normal);
+  letter-spacing: var(--letter-spacing-normal);
+  white-space: nowrap;
+}
+
+.amount {
+  margin: 0;
+  font-size: var(--text-title-2);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-normal);
+  letter-spacing: var(--letter-spacing-tighter);
+  color: var(--color-text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.buttonArea {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--spacing-2);
+  width: 100%;
+}
+
+.actionButton {
+  background: var(--color-interactive-brand-secondary);
+}
+
+.bottomArea {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-6);
+  width: 100%;
+}
+
+.optionRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  color: var(--color-text-primary);
+}
+
+.rowLabel {
+  margin: 0;
+  font-size: var(--text-caption-strong);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--line-height-normal);
+}
+
+.rowValue {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  text-align: right;
+}
+
+.rowValueText {
+  font-size: var(--text-subtitle);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-normal);
+  letter-spacing: var(--letter-spacing-tight);
+  text-align: right;
+}
+
+/* Variant: small — center content, no bottom area / actions, tighter inner gap. */
+.sm .inner {
+  gap: var(--spacing-4);
+}

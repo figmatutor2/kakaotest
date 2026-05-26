@@ -1,0 +1,32 @@
+.thumbnail {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: var(--radius-pill);
+  flex-shrink: 0;
+  position: relative;
+}
+
+.default {
+  background: var(--color-bg-thumbnail-default);
+  color: var(--color-icon-on-color);
+}
+
+.avatar,
+.photo {
+  background: var(--color-bg-thumbnail-default);
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.mark {
+  width: 40%;
+  height: 50%;
+  display: block;
+}

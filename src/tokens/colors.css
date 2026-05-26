@@ -1,0 +1,116 @@
+:root {
+  /* ──────────────────────────────────────────────────────────────
+   * PRIMITIVES — raw color values (single source of truth)
+   * ────────────────────────────────────────────────────────────── */
+
+  /* Gray scale */
+  --primitive-gray-900: #000000;
+  --primitive-gray-800: #222222;
+  --primitive-gray-700: #333333;
+  --primitive-gray-500: #666666;
+  --primitive-gray-400: #888888;
+  --primitive-gray-300: #aaaaaa;
+  --primitive-gray-200: #e1e1e1;
+  --primitive-gray-100: #e6e6e6;
+  --primitive-gray-50: #f7f7f7;
+
+  /* Yellow (brand accent scale) */
+  --primitive-yellow-900: #2e2205;
+  --primitive-yellow-800: #5c4308;
+  --primitive-yellow-700: #8f7409;
+  --primitive-yellow-600: #c49e0c;
+  --primitive-yellow-500: #ffe200;
+  --primitive-yellow-400: #fbd900;
+  --primitive-yellow-300: #fae44c;
+  --primitive-yellow-200: #fcf09a;
+  --primitive-yellow-100: #fef7cc;
+  --primitive-yellow-50: #fefce8;
+
+  /* Brand accent colors */
+  --primitive-brand-orange: #ed8e48;
+  --primitive-brand-blue: #3d81f6;
+  --primitive-brand-red: #df5444;
+  --primitive-brand-green: #6bb86e;
+
+  /* White alpha scale */
+  --primitive-white: #ffffff;
+  --primitive-white-alpha-0: #ffffff00;
+  --primitive-white-alpha-10: #ffffff1a;
+  --primitive-white-alpha-20: #ffffff33;
+  --primitive-white-alpha-30: #ffffff4d;
+  --primitive-white-alpha-40: #ffffff66;
+  --primitive-white-alpha-50: #ffffff80;
+  --primitive-white-alpha-60: #ffffff99;
+  --primitive-white-alpha-70: #ffffffb2;
+  --primitive-white-alpha-80: #ffffffcc;
+  --primitive-white-alpha-90: #ffffffe5;
+
+  /* Black alpha scale */
+  --primitive-black-alpha-0: #00000000;
+  --primitive-black-alpha-10: #0000001a;
+  --primitive-black-alpha-20: #00000033;
+  --primitive-black-alpha-30: #0000004d;
+  --primitive-black-alpha-40: #00000066;
+  --primitive-black-alpha-50: #00000080;
+  --primitive-black-alpha-60: #00000099;
+  --primitive-black-alpha-70: #000000b2;
+  --primitive-black-alpha-80: #000000cc;
+  --primitive-black-alpha-90: #000000e5;
+
+  /* ──────────────────────────────────────────────────────────────
+   * SEMANTIC TOKENS — reference primitives only
+   * ────────────────────────────────────────────────────────────── */
+
+  /* Text */
+  --color-text-default: var(--primitive-gray-900);
+  --color-text-primary: var(--primitive-gray-800);
+  --color-text-secondary: var(--primitive-gray-700);
+  --color-text-tertiary: var(--primitive-gray-500);
+  --color-text-placeholder: var(--primitive-gray-400);
+  --color-text-disabled: var(--primitive-gray-300);
+  --color-text-white: var(--primitive-white);
+
+  /* Background */
+  --color-bg-default: var(--primitive-gray-50);
+  --color-bg-primary: var(--primitive-white);
+  --color-bg-secondary: var(--primitive-gray-50);
+
+  /* Overlay backgrounds */
+  --color-bg-overlay-30: var(--primitive-white-alpha-30); /* Glass surface — TabBar/Fab */
+
+  /* Brand surface — Card background (Figma `interactive/brand-primary`) */
+  --color-bg-card-brand: var(--primitive-yellow-500);
+
+  /* Thumbnail default background — neutral subtle fill */
+  --color-bg-thumbnail-default: var(--primitive-black-alpha-10);
+
+  /* Border */
+  --color-border-default: var(--primitive-yellow-400);
+  --color-border-divider: var(--primitive-gray-200);
+
+  /* Interactive */
+  --color-interactive-action: var(--primitive-brand-blue);
+  --color-interactive-warning: var(--primitive-brand-orange);
+  --color-interactive-danger: var(--primitive-brand-red);
+  --color-interactive-positive: var(--primitive-brand-green);
+  --color-interactive-brand-secondary: var(--primitive-yellow-400);
+
+  /* Icon */
+  --color-icon-primary: var(--primitive-gray-900);
+  --color-icon-secondary: var(--primitive-gray-700);
+  --color-icon-tertiary: var(--primitive-gray-400);
+  --color-icon-on-color: var(--primitive-white);
+  --color-icon-inverse: var(--primitive-gray-400);
+  --color-icon-border: var(--primitive-gray-200);
+  --color-icon-danger: var(--primitive-brand-red);
+  --color-icon-action: var(--primitive-brand-blue);
+
+  /* Brand (semantic alias) */
+  --color-brand-primary: var(--primitive-yellow-400);
+
+  /* Status (semantic aliases for backward compatibility) */
+  --color-status-success: var(--primitive-brand-green);
+  --color-status-error: var(--primitive-brand-red);
+  --color-status-warning: var(--primitive-brand-orange);
+  --color-status-info: var(--primitive-brand-blue);
+}

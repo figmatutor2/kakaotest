@@ -1,0 +1,107 @@
+@import 'tailwindcss';
+@import './tokens/index.css';
+
+@theme inline {
+  /* ────────── Colors (semantic only) ────────── */
+  --color-bg-default: var(--color-bg-default);
+  --color-bg-primary: var(--color-bg-primary);
+  --color-bg-secondary: var(--color-bg-secondary);
+
+  --color-text-default: var(--color-text-default);
+  --color-text-primary: var(--color-text-primary);
+  --color-text-secondary: var(--color-text-secondary);
+  --color-text-tertiary: var(--color-text-tertiary);
+  --color-text-placeholder: var(--color-text-placeholder);
+  --color-text-disabled: var(--color-text-disabled);
+  --color-text-white: var(--color-text-white);
+
+  --color-border-default: var(--color-border-default);
+
+  --color-interactive-action: var(--color-interactive-action);
+  --color-interactive-warning: var(--color-interactive-warning);
+  --color-interactive-danger: var(--color-interactive-danger);
+  --color-interactive-positive: var(--color-interactive-positive);
+
+  --color-icon-primary: var(--color-icon-primary);
+  --color-icon-secondary: var(--color-icon-secondary);
+  --color-icon-tertiary: var(--color-icon-tertiary);
+  --color-icon-on-color: var(--color-icon-on-color);
+  --color-icon-inverse: var(--color-icon-inverse);
+  --color-icon-border: var(--color-icon-border);
+  --color-icon-danger: var(--color-icon-danger);
+  --color-icon-action: var(--color-icon-action);
+
+  --color-brand-primary: var(--color-brand-primary);
+  --color-status-success: var(--color-status-success);
+  --color-status-error: var(--color-status-error);
+  --color-status-warning: var(--color-status-warning);
+  --color-status-info: var(--color-status-info);
+
+  /* ────────── Spacing ────────── */
+  --spacing-1: var(--spacing-1);
+  --spacing-2: var(--spacing-2);
+  --spacing-3: var(--spacing-3);
+  --spacing-4: var(--spacing-4);
+  --spacing-5: var(--spacing-5);
+  --spacing-6: var(--spacing-6);
+  --spacing-7: var(--spacing-7);
+  --spacing-8: var(--spacing-8);
+
+  --spacing-xs: var(--spacing-xs);
+  --spacing-sm: var(--spacing-sm);
+  --spacing-md: var(--spacing-md);
+  --spacing-lg: var(--spacing-lg);
+  --spacing-xl: var(--spacing-xl);
+  --spacing-2xl: var(--spacing-2xl);
+
+  /* ────────── Radius ────────── */
+  --radius-xs: var(--radius-xs);
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+  --radius-lg: var(--radius-lg);
+  --radius-xl: var(--radius-xl);
+  --radius-pill: var(--radius-pill);
+  --radius-full: var(--radius-full);
+
+  /* ────────── Typography ────────── */
+  --font-sans: var(--font-family-sans);
+
+  --text-display: var(--text-display);
+  --text-title-1: var(--text-title-1);
+  --text-title-2: var(--text-title-2);
+  --text-title-3: var(--text-title-3);
+  --text-subtitle: var(--text-subtitle);
+  --text-body: var(--text-body);
+  --text-body-strong: var(--text-body-strong);
+  --text-caption: var(--text-caption);
+  --text-caption-strong: var(--text-caption-strong);
+  --text-caption-action: var(--text-caption-action);
+  --text-caption-info: var(--text-caption-info);
+  --text-label: var(--text-label);
+
+  --text-xs: var(--text-xs);
+  --text-sm: var(--text-sm);
+  --text-base: var(--text-base);
+  --text-md: var(--text-md);
+  --text-lg: var(--text-lg);
+  --text-xl: var(--text-xl);
+  --text-2xl: var(--text-2xl);
+
+  --font-weight-regular: var(--font-weight-regular);
+  --font-weight-medium: var(--font-weight-medium);
+  --font-weight-semibold: var(--font-weight-semibold);
+  --font-weight-bold: var(--font-weight-bold);
+
+  --leading-normal: var(--line-height-normal);
+
+  --tracking-tightest: var(--letter-spacing-tightest);
+  --tracking-tighter: var(--letter-spacing-tighter);
+  --tracking-tight: var(--letter-spacing-tight);
+  --tracking-normal: var(--letter-spacing-normal);
+
+  /* ────────── Effects ────────── */
+  --shadow-drop: var(--shadow-drop);
+  --shadow-glass: var(--shadow-glass);
+  --shadow-sm: var(--shadow-sm);
+  --shadow-md: var(--shadow-md);
+}

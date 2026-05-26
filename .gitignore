@@ -1,0 +1,19 @@
+.claude/settings.local.json
+node_modules/
+dist/
+storybook-static/
+.env
+.env.*
+!.env.example
+
+# Build caches
+*.tsbuildinfo
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*

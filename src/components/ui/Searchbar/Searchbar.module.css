@@ -1,0 +1,42 @@
+.searchbar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-4);
+  padding: var(--spacing-6) var(--spacing-7);
+  background: var(--color-bg-primary);
+  border: 0;
+  border-radius: var(--radius-pill);
+  box-shadow: var(--shadow-drop);
+  color: var(--color-text-primary);
+  cursor: pointer;
+  transition: filter 120ms ease;
+}
+
+.searchbar:hover {
+  filter: brightness(0.98);
+}
+
+.searchbar:active {
+  filter: brightness(0.95);
+}
+
+.searchbar:focus-visible {
+  outline: var(--spacing-1) solid var(--color-interactive-action);
+  outline-offset: var(--spacing-1);
+}
+
+.searchbar:disabled {
+  color: var(--color-text-disabled);
+  cursor: not-allowed;
+  filter: none;
+}
+
+.label {
+  font-family: var(--font-family-sans);
+  font-size: var(--text-subtitle);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-normal);
+  letter-spacing: var(--letter-spacing-tight);
+  white-space: nowrap;
+}

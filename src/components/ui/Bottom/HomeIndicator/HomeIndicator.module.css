@@ -1,0 +1,18 @@
+.root {
+  position: relative;
+  width: 100%;
+  /* ⚠️ 누락된 토큰: 21px (iOS 시스템 home indicator zone 높이) */
+  height: 21px;
+}
+
+.pill {
+  position: absolute;
+  left: 50%;
+  bottom: var(--spacing-4);
+  transform: translateX(-50%);
+  /* ⚠️ 누락된 토큰: 139px × 5px (iOS 시스템 home indicator dimensions) */
+  width: 139px;
+  height: 5px;
+  background: var(--color-icon-primary);
+  border-radius: var(--radius-full);
+}

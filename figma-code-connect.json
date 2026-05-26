@@ -1,0 +1,46 @@
+{
+  "_설명": "Figma Code Connect 매핑. Claude Code에서 get_code_connect_suggestions 실행 후 자동 생성됨.",
+  "mappings": {
+    "19:5449": {
+      "component": "Searchbar",
+      "path": "src/components/ui/Searchbar/Searchbar.tsx"
+    },
+    "19:5154": {
+      "component": "Card",
+      "path": "src/components/ui/Card/Card.tsx",
+      "props": { "variant": "lg" }
+    },
+    "19:5253": {
+      "component": "Card",
+      "path": "src/components/ui/Card/Card.tsx",
+      "props": { "variant": "sm" }
+    },
+    "33:261": {
+      "component": "Thumbnail",
+      "path": "src/components/ui/Thumbnail/Thumbnail.tsx",
+      "props": { "variant": "default" }
+    },
+    "33:278": {
+      "component": "Thumbnail",
+      "path": "src/components/ui/Thumbnail/Thumbnail.tsx",
+      "props": { "variant": "avatar" }
+    },
+    "33:277": {
+      "component": "Thumbnail",
+      "path": "src/components/ui/Thumbnail/Thumbnail.tsx",
+      "props": { "variant": "photo" }
+    },
+    "19:5158": {
+      "component": "Divider",
+      "path": "src/components/ui/Divider/Divider.tsx"
+    },
+    "19:5658": {
+      "component": "Banner",
+      "path": "src/components/ui/Banner/Banner.tsx"
+    },
+    "172:695": {
+      "component": "BannerImage",
+      "path": "src/components/ui/BannerImage/BannerImage.tsx"
+    }
+  }
+}
