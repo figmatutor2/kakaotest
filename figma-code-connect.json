@@ -41,6 +41,10 @@
     "172:695": {
       "component": "BannerImage",
       "path": "src/components/ui/BannerImage/BannerImage.tsx"
+    },
+    "19:5725": {
+      "component": "TopNav",
+      "path": "src/components/ui/TopNav/TopNav.tsx"
     }
   }
 }

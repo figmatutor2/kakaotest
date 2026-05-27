@@ -1,0 +1,83 @@
+.page {
+  /* iPhone 16 frame: 393 × 852, but content is free to scroll vertically. */
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  width: 100%;
+  min-height: 100vh;
+  margin: 0 auto;
+  max-width: 393px;
+  background: var(--color-bg-default);
+  font-family: var(--font-family-sans);
+  color: var(--color-text-primary);
+  /* Reserve room for the fixed BottomNav (TabBar height + HomeIndicator + gap). */
+  padding-bottom: calc(var(--spacing-8) * 6);
+  box-sizing: border-box;
+}
+
+.statusBarSlot {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  width: 100%;
+}
+
+.searchbarRow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: var(--spacing-4) var(--spacing-7);
+  box-sizing: border-box;
+}
+
+.bannerSection {
+  padding: var(--spacing-4) var(--spacing-7);
+}
+
+.categorySection {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: var(--spacing-5) var(--spacing-7);
+  box-sizing: border-box;
+  overflow-x: auto;
+  overflow-y: hidden;
+  /* Hide scrollbar across engines */
+  scrollbar-width: none;
+}
+
+.categorySection::-webkit-scrollbar {
+  display: none;
+}
+
+.cardSection {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-xs) var(--spacing-7);
+}
+
+/* Override Card background per Figma small-card colors using semantic tokens. */
+.cardSmYellowLight {
+  background: var(--color-bg-card-brand);
+}
+
+.cardSmGray {
+  background: var(--color-bg-primary);
+}
+
+.cardSmPositive {
+  background: var(--color-interactive-positive);
+}
+
+.bottomDock {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 393px;
+  z-index: 5;
+  background: var(--color-bg-default);
+}
