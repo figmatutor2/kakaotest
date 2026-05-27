@@ -33,7 +33,7 @@ export function HomePage() {
       </div>
 
       <div className={styles.searchbarRow}>
-        <Searchbar className={styles.searchbar} label="AI에게 검색해 보세요" />
+        <Searchbar label="AI에게 검색해 보세요" />
       </div>
 
       <section className={styles.bannerSection} aria-label="프로모션 배너">
@@ -49,8 +49,8 @@ export function HomePage() {
       <nav className={styles.categorySection} aria-label="빠른 메뉴">
         <Category>
           <CategoryItem icon="id-card" label="내 신용점수" />
-          <CategoryItem icon="id-card" label="대출 한도" />
-          <CategoryItem icon="id-card" label="공과금" />
+          <CategoryItem label="대출 한도" />
+          <CategoryItem label="공과금" />
         </Category>
       </nav>
 
@@ -59,7 +59,14 @@ export function HomePage() {
           variant="lg"
           title="지출 통장"
           amount="1,500,211원"
-          thumbnail={<Thumbnail variant="default" size={32} />}
+          thumbnail={
+            <Thumbnail
+              variant="avatar"
+              src="/images/showcase/thumbnail-avatar-ryan.png"
+              alt="지출 통장"
+              size={32}
+            />
+          }
           actions={[{ label: '카드신청' }, { label: '이체' }]}
           bottomRows={[
             { label: '세이프박스', value: '130,437원' },
@@ -74,14 +81,30 @@ export function HomePage() {
           variant="sm"
           title="비상금 통장"
           amount="320,000원"
-          thumbnail={<Thumbnail variant="default" size={32} />}
+          showTitleStar={false}
+          thumbnail={
+            <Thumbnail
+              variant="photo"
+              src="/images/showcase/thumbnail-photo-person.png"
+              alt="비상금 통장"
+              size={32}
+            />
+          }
         />
         <Card
-          className={styles.cardSmGray}
+          className={styles.cardSmPositive}
           variant="sm"
           title="모임 통장"
           amount="80,500원"
-          thumbnail={<Thumbnail variant="default" size={32} />}
+          showTitleStar={false}
+          thumbnail={
+            <Thumbnail
+              variant="photo"
+              src="/images/showcase/thumbnail-photo-person.png"
+              alt="모임 통장"
+              size={32}
+            />
+          }
         />
       </section>
 

@@ -33,7 +33,7 @@ export function HomeVariation() {
       </div>
 
       <div className={styles.searchbarRow}>
-        <Searchbar className={styles.searchbar} label="여름 휴가 이벤트를 알려드려요" />
+        <Searchbar label="여름 휴가 이벤트를 알려드려요" />
       </div>
 
       <section className={styles.bannerSection} aria-label="프로모션 배너">

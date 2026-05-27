@@ -31,10 +31,6 @@
   box-sizing: border-box;
 }
 
-.searchbar {
-  width: 100%;
-}
-
 .bannerSection {
   padding: var(--spacing-4) var(--spacing-7);
 }
@@ -64,11 +60,15 @@
 
 /* Override Card background per Figma small-card colors using semantic tokens. */
 .cardSmYellowLight {
-  background: var(--color-bg-primary);
+  background: var(--color-bg-card-brand);
 }
 
 .cardSmGray {
   background: var(--color-bg-primary);
+}
+
+.cardSmPositive {
+  background: var(--color-interactive-positive);
 }
 
 .bottomDock {
