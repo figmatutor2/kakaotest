@@ -1,0 +1,28 @@
+.statusBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  /* iOS status bar: 12px vertical, 24px horizontal on iPhone 16 */
+  padding: var(--spacing-6) var(--spacing-2xl);
+  box-sizing: border-box;
+  background: var(--color-bg-default);
+  color: var(--color-text-default);
+  font-family: var(--font-family-sans);
+}
+
+.time {
+  font-size: var(--text-lg);
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: var(--letter-spacing-tight);
+  line-height: var(--line-height-normal);
+  color: var(--color-text-default);
+  font-variant-numeric: tabular-nums;
+}
+
+.icons {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-2);
+  color: var(--color-icon-primary);
+}
