@@ -10,14 +10,20 @@ const preview: Preview = {
       },
     },
     backgrounds: {
-      default: 'app',
-      values: [
-        { name: 'app', value: 'var(--color-bg-primary)' },
-        { name: 'secondary', value: 'var(--color-bg-secondary)' },
-      ],
+      options: {
+        app: { name: 'app', value: 'var(--color-bg-primary)' },
+        secondary: { name: 'secondary', value: 'var(--color-bg-secondary)' },
+      },
     },
   },
+
   tags: ['autodocs'],
+
+  initialGlobals: {
+    backgrounds: {
+      value: 'app',
+    },
+  },
 };
 
 export default preview;
